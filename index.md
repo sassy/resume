@@ -79,6 +79,7 @@
 - Google cloud
 - Firestore
 - Next.js
+- AIエージェント: Claude Code、Devin
 
 APIサーバーはRustで、axumフレームワークで構築しており、
 async-graphql で GraphQL を実装しています。
