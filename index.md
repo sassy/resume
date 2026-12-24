@@ -273,8 +273,6 @@ cordovaを提案し、社内アプリでのSDKとして提供できるような�
 
 - 2014/10-2014/11
 - Vehicle APIを使ったHTMLアプリを動かすためのJavaScript polyfillを作成
-- https://rawgit.com/w3c/automotive-bg/master/snapshots/vehicle_spec_snapshot_latest.html
-- https://rawgit.com/w3c/automotive-bg/master/snapshots/data_spec_snapshot_latest.html
 - 車載のデータを取得し、APIで取得できるようにする
 
 ### 車載SNS連携試作
@@ -412,10 +410,3 @@ C言語でSVG文書をパースし、
 
 - https://www.npmjs.com/~sassy
 
-## 開発したLINEClovaスキル
-
-- https://clova.line.me/clova-ai/skillstore/skill/io.github.com.sassy.nogibirthday
-- https://clova.line.me/clova-ai/skillstore/skill/io.sassy.github.syukkinsupport
-- https://clova.line.me/clova-ai/skillstore/skill/com.github.sassy.kawaii
-- https://clova.line.me/clova-ai/skillstore/skill/com.github.sassy.kanpai
-- https://clova.line.me/clova-ai/skillstore/skill/com.github.sassy.newterm
